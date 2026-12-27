@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chee Giee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-white">
+
+
+    <main class="min-h-screen flex justify-center">
+
+        <!-- halaman depan -->
+        <section id="splash-screen"
+            class="splash-screen relative w-full max-w-md min-h-screen bg-[#C7D936] overflow-hidden">
+
+            <div class="logo-container">
+
+                <div class="eyebrows">
+                    <div class="eyebrow left"></div>
+                    <div class="eyebrow right"></div>
+                </div>
+
+                <div class="eyes">
+                    <div class="eye">
+                        <div class="pupil">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="eye">
+                        <div class="pupil">
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nose"></div>
+            </div>
+
+            <h1 class="app-name">
+                CHEE<br>GIEE
+            </h1>
+
+            <div class="bottom-shape"></div>
+        </section>
+
+
+        <!-- register -->
+        <section id="register-screen"
+            class="register-screen relative w-full max-w-md min-h-screen bg-[#FFFDE9] overflow-hidden hidden">
+
+            <div class="register-container">
+
+                <h1 class="register-title">
+                    Ready to more<br>
+                    organize life?
+                </h1>
+
+                <form id="register-form">
+
+                    <div class="form-group">
+                        <label for="username">username</label>
+                        <input type="text" id="username" placeholder="Enter username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">email</label>
+                        <input type="email" id="email" placeholder="Enter email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">password</label>
+                        <input type="password" id="password" placeholder="Enter password" required>
+                    </div>
+
+                    <p class="another-way">another way</p>
+
+                    <div class="social-buttons">
+                        <button type="button" class="google-btn">
+                            <span>G</span> Google
+                        </button>
+
+                        <button type="button" class="facebook-btn">
+                            <span>f</span> Facebook
+                        </button>
+                    </div>
+
+                    <button type="submit" class="ready-btn">
+                        I'm ready
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- beranda -->
+        <section id="home-screen" class="home-screen w-full max-w-md min-h-screen bg-[#FFFDE9] relative hidden">
+
+            <div class="home-container">
+
+<!-- SEARCH BAR -->
+<div class="search-bar">
+    <input type="text" placeholder="Search food...">
+
+    <svg class="search-icon" viewBox="0 0 48 48">
+        <circle
+            cx="20"
+            cy="20"
+            r="13"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4.5"
+        />
+
+        <path
+            d="M30 30 L43 43"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4.5"
+            stroke-linecap="round"
+        />
+    </svg>
+</div>
+
+                <!-- banner-->
+                <div class="progress-banner" id="history-button">
+                    <div class="progress-text">
+                        <p>Hello <span id="display-username">USER</span>!</p>
+                        <h2>LOOK<br> Your Progress<br> Here!</h2>
+                    </div>
+
+                 <!-- ICON BOOKMARK -->
+<div class="progress-icon">
+    <svg viewBox="0 0 48 48">
+        <path
+            d="M10 5 Q10 3 13 3 H35 Q38 3 38 6 V44 L24 34 L10 44 Z"
+            fill="currentColor"
+        />
+    </svg>
+</div>
+                </div>
+
+                <!-- daftar makanan -->
+                <div class="food-grid">
+
+                    <div class="food-card">
+                        <img src="images/pixel_sari_roti.png" alt="Sandwich Cokelat Sari Roti 42 g">
+                        <h3>Sandwich Cokelat Sari Roti 42 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Cimory Almond Milk Pixel Art.png" alt="Cimory Almond Milk 250 ml">
+                        <h3>Cimory Almond Milk 250 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/pixel_tango.png" alt="Tango Wafer Vanilla Delight 39 g">
+                        <h3>Tango Wafer Vanilla Delight 39 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Kawaii Pixel Tehbotol Carton.png" alt="Teh Botol 300 ml">
+                        <h3>Teh Botol 300 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Cute Pixel Yakult Bottle.png" alt="Yakult 325 ml">
+                        <h3>Yakult 325 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/teh pucuk.jpeg" alt="Teh Pucuk Harum 350 ml">
+                        <h3>Teh Pucuk Harum 350 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/indomie goreng.jpeg" alt="Indomie Goreng 85 g">
+                        <h3>Indomie Goreng 85 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/indomie rendang.jpeg" alt="Indomie Goreng Rendang 91 g">
+                        <h3>Indomie Goreng Rendang 91 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/indomie goreng aceh.jpeg" alt="Indomie Goreng Aceh 90 g">
+                        <h3>Indomie Goreng Aceh 90 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/popmie baso.jpeg" alt="Pop Mie Rasa Baso 75 g">
+                        <h3>Pop Mie Rasa Baso 75 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                     <div class="food-card">
+                        <img src="images/popmie ayam.jpeg" alt="Pop Mie Rasa Ayam 75 g">
+                        <h3>Pop Mie Rasa Ayam 75 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                     <div class="food-card">
+                        <img src="images/bengbeng.jpeg" alt="Beng-beng 25 g">
+                        <h3>Beng-beng 25 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Ultra Milk Coklat.png" alt="Ultra Milk Rasa Coklat 250 ml">
+                        <h3>Ultra Milk Rasa Coklat 250 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Pixel Strawberry Ultra Milk Carton.png" alt="Ultra Milk Rasa Stroberi 250 ml">
+                        <h3>Ultra Milk Rasa Stroberi 250 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Pixel-Art Sobek Cokelat Snack Poster.png" alt="Roti Sobek Cokelat 214 g">
+                        <h3>Roti Sobek Cokelat 214 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Pixel Art Teh Kotak Celebration.png" alt="Teh Kotak 300 ml">
+                        <h3>Teh Kotak 300 ml</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                    <div class="food-card">
+                        <img src="images/Pixel Nabati Wafer on Crimson.png" alt="Nabati Wafer Richoco 37 g">
+                        <h3>Nabati Wafer Richoco 37 g</h3>
+                        <button class="more-info-btn">more info</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+<div class="scan-navigation">
+    <button id="scan-button" aria-label="Input Barcode">
+
+        <svg class="search-icon" viewBox="0 0 48 48">
+            <circle
+                cx="20"
+                cy="20"
+                r="13"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4.5"
+            />
+
+            <path
+                d="M30 30 L43 43"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="4.5"
+                stroke-linecap="round"
+            />
+        </svg>
+
+    </button>
+</div>
+
+        </section>
+
+        <section id="detail-screen" class="detail-screen hidden">
+            <button id="back-detail">← Back</button>
+
+            <div class="detail-content">
+                <img id="detail-image" src="" alt="Product">
+
+                <h2 id="detail-name">Nama Produk</h2>
+
+                <p id="detail-description">
+                    Informasi produk akan ditampilkan di sini.
+                </p>
+
+                <h3 class="nutrition-title">Nutrition Fact</h3>
+
+                <div class="nutrition-chart">
+                    <div class="nutrition-bar sugar">
+                        <span>GULA</span>
+                    </div>
+
+                    <div class="nutrition-bar fat">
+                        <span>LEMAK</span>
+                    </div>
+
+                    <div class="nutrition-bar salt">
+                        <span>GARAM</span>
+                    </div>
+                </div>
+
+                <p class="nutrition-note">*per 100g</p>
+
+                <label for="portion-input">Your portion (gram)</label>
+                <input type="number" id="portion-input" min="1" placeholder="Masukkan gram">
+
+                <button id="check-result">CHECK RESULT ➜</button>
+            </div>
+        </section>
+
+        <!-- halaman result -->
+        <section id="result-screen" class="result-screen hidden">
+            <button id="back-result">← Back</button>
+
+            <div class="result-content">
+                <h2>YOUR RESULT</h2>
+
+                <img id="result-image" src="" alt="Product">
+
+                <h3 id="result-name">Nama Produk</h3>
+
+                <p id="result-portion">Porsi: 0 gram</p>
+
+                <div class="result-nutrition">
+                    <h3>Nutrition Result</h3>
+
+                    <div class="result-item">
+                        <span>Gula</span>
+                        <strong id="result-sugar">0 gram</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Lemak</span>
+                        <strong id="result-fat">0 gram</strong>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Garam</span>
+                        <strong id="result-salt">0 gram</strong>
+                    </div>
+                </div>
+                <h3 class="consumption-title">Consumption Date</h3>
+
+<div class="calendar">
+    <div class="calendar-header">
+        <button id="prev-month">&lt;</button>
+        <h3 id="month-year">December 2026</h3>
+        <button id="next-month">&gt;</button>
+    </div>
+
+    <div class="calendar-days">
+        <span>MON</span>
+        <span>TUE</span>
+        <span>WED</span>
+        <span>THU</span>
+        <span>FRI</span>
+        <span>SAT</span>
+        <span>SUN</span>
+    </div>
+
+    <div id="calendar-date" class="calendar-date"></div>
+</div>
+
+<input type="hidden" id="consumption-date">
+
+
+                <button id="save-history">
+                    Save to History
+                </button>
+            </div>
+        </section>
+
+
+<!-- HALAMAN FOOD HISTORY -->
+<section id="history-screen" class="history-screen hidden">
+
+    <div class="history-header">
+        <button id="back-history">↶</button>
+        <button id="edit-history">✎</button>
+    </div>
+
+    <h1>Here's your<br>Food History!</h1>
+
+    <div id="history-list">
+
+    </div>
+
+</section>
+
+
+<!-- HALAMAN INPUT BARCODE -->
+<section id="scan-screen"
+    class="scan-screen w-full max-w-md min-h-screen relative hidden">
+
+    <button id="back-home" class="back-button">
+        ↶
+    </button>
+
+    <div class="input-barcode-content">
+
+        <!-- Ilustrasi barcode -->
+        <div class="barcode-icon">
+            <img src="images/nomor-barcode-produk.png" alt="Ilustrasi nomor barcode produk">
+        </div>
+
+        <!-- Judul -->
+        <h1 class="barcode-title">
+            INPUT BARCODE
+        </h1>
+
+        <p class="barcode-description">
+            Masukkan nomor barcode produk untuk mengetahui
+            informasi kandungan gizinya.
+        </p>
+
+        <!-- Petunjuk -->
+        <div class="barcode-guide">
+            <h3>Bagaimana cara menemukan nomor barcode?</h3>
+
+            <p>1. Ambil produk makanan atau minuman.</p>
+            <p>2. Cari gambar barcode pada kemasan produk.</p>
+            <p>3. Perhatikan angka yang terletak di bawah barcode.</p>
+            <p>4. Masukkan angka tersebut pada kolom di bawah.</p>
+        </div>
+
+        <!-- Form input barcode -->
+        <div class="barcode-form">
+
+            <label for="barcode-input">
+                Nomor Barcode Produk
+            </label>
+
+            <input
+                type="text"
+                id="barcode-input"
+                placeholder="Contoh: 0089686010947"
+                inputmode="numeric"
+                autocomplete="off"
+                maxlength="14"
+            >
+
+            <p class="barcode-hint">
+                Masukkan 8–14 digit angka barcode.
+            </p>
+
+            <button id="search-barcode" class="search-barcode-button">
+                CARI PRODUK ➜
+            </button>
+
+        </div>
+
+        <!-- Pesan kesalahan -->
+        <p id="barcode-error" class="barcode-error hidden"></p>
+
+    </div>
+
+</section>
+
+
+        <!-- HALAMAN PRODUCT NOT FOUND -->
+<section id="not-found-screen"
+    class="not-found-screen w-full max-w-md min-h-screen relative hidden">
+
+    <button id="back-not-found" class="back-button">
+        ↶
+    </button>
+
+    <div class="not-found-content">
+       <!-- Ilustrasi Product Not Found -->
+<div class="not-found-illustration">
+    <img
+        src="images/product-not-found.png"
+        alt="Ilustrasi produk tidak ditemukan"
+    >
+</div>
+
+        <h1>PRODUCT<br>NOT FOUND!</h1>
+
+        <p>
+            Sorry, we couldn't find your product.
+            Please try another barcode.
+        </p>
+
+        <button id="try-again">
+            TRY AGAIN
+        </button>
+    </div>
+
+</section>
+
+    </main>
+
+
+  <script src="./main.js"></script>
+</body>
+
+</html>

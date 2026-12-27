@@ -1,0 +1,1023 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.splash-screen {
+    position: relative;
+}
+
+/* logo mata */
+.logo-container {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* alis */
+.eyebrows {
+    width: 250px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.eyebrow {
+    width: 65px;
+    height: 9px;
+    background-color: black;
+    border-radius: 20px;
+}
+
+.eyebrow.left {
+    transform: rotate(-35deg);
+}
+
+.eyebrow.right {
+    transform: rotate(35deg);
+}
+
+/* mata */
+.eyes {
+    display: flex;
+    gap: 8px;
+}
+
+.eye {
+    width: 110px;
+    height: 110px;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* bola mata */
+.pupil {
+    width: 80px;
+    height: 80px;
+    background-color: #170B0D;
+    border-radius: 50%;
+    position: relative;
+}
+
+.pupil span {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+/* hidung */
+.nose {
+    width: 32px;
+    height: 32px;
+    background-color: #FF8585;
+    border-radius: 50%;
+    margin-top: 12px;
+}
+
+/* nama */
+.app-name {
+    position: absolute;
+    top: 54%;
+    width: 100%;
+    text-align: center;
+    font-size: 52px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.1;
+    color: black;
+}
+
+/* lengkungan */
+.bottom-shape {
+    position: absolute;
+    bottom: -80px;
+    left: -15%;
+    width: 130%;
+    height: 35%;
+    background-color: #FFFDE9;
+    border-radius: 50% 50% 0 0;
+}
+
+
+/* register */
+.register-screen {
+    background-color: #FFFDE9;
+}
+
+.register-container {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    width: 100%;
+    padding: 0 45px;
+}
+
+/* judul register */
+.register-title {
+    color: #536DB0;
+    font-size: 30px;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+/* form */
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    color: #E7B83F;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 4px;
+}
+
+.form-group input {
+    width: 100%;
+    height: 42px;
+    background-color: #C9DB37;
+    border: none;
+    border-bottom: 4px solid #F47B76;
+    border-radius: 12px;
+    padding: 0 12px;
+    outline: none;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+.form-group input::placeholder {
+    color: transparent;
+}
+
+/* teks 'another way' */
+.another-way {
+    text-align: center;
+    color: #BD8649;
+    font-weight: bold;
+    font-style: italic;
+    margin: 15px 0 10px;
+}
+
+/* tombol sosmed*/
+.social-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-buttons button {
+    flex: 1;
+    background-color: #D9D9D9;
+    color: #F47B76;
+    font-weight: bold;
+    font-style: italic;
+    padding: 7px 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.google-btn span {
+    color: #8B4BEA;
+    font-size: 18px;
+}
+
+.facebook-btn span {
+    color: #1877F2;
+    font-size: 18px;
+}
+
+/* tombol (i'm ready) */
+.ready-btn {
+    display: block;
+    width: 80%;
+    margin: 22px auto 0;
+    padding: 8px;
+    background-color: #C90045;
+    color: #FFF3A0;
+    font-size: 23px;
+    font-weight: 900;
+    font-style: italic;
+    border: none;
+    cursor: pointer;
+}
+
+.ready-btn:hover {
+    background-color: #A90039;
+}
+
+
+
+/* beranda */
+.home-screen {
+    background-color: #FFFDE9;
+    padding-bottom: 90px;
+}
+
+.home-container {
+    padding: 25px 35px;
+}
+
+/* pencarian */
+.search-bar {
+    width: 100%;
+    height: 34px;
+    background-color: #FFD5D8;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    margin-bottom: 22px;
+}
+
+.search-bar input {
+    flex: 1;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+.search-bar .search-icon {
+    width: 25px;
+    height: 25px;
+    color: #B90045;
+    flex-shrink: 0;
+}
+
+/* banner */
+.progress-banner {
+    width: 100%;
+    height: 130px;
+    background-color: #FF777B;
+    border: 12px solid #FFF000;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.progress-text {
+    color: white;
+    font-style: italic;
+    line-height: 1.1;
+}
+
+.progress-text p {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.progress-text h2 {
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.progress-icon {
+    width: 95px;
+    height: 95px;
+    color: #FFF000;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-icon svg {
+    width: 75px;
+    height: 85px;
+}
+
+/* food grid */
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+/* food card */
+.food-card {
+    background-color: #FFD5D8;
+    border-radius: 8px;
+    padding: 8px;
+    text-align: center;
+    min-width: 0;
+}
+
+.food-card img,
+.food-placeholder {
+    width: 100%;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #C58B8B;
+}
+
+.food-card h3 {
+    color: #B90045;
+    font-size: 14px;
+    font-weight: 900;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+.food-card button {
+    background-color: #D7E32F;
+    color: #FFF000;
+    border: none;
+    border-radius: 20px;
+    padding: 3px 14px;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: italic;
+    cursor: pointer;
+}
+
+/* scan */
+.scan-navigation {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 448px;
+
+    height: 55px;
+    background-color: #FFD43B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scan-navigation button {
+    position: absolute;
+    top: -30px;
+    width: 100px;
+    height: 75px;
+    background-color: #FFCE00;
+    border: 5px solid white;
+    border-radius: 50%;
+    color: #B90045;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.scan-navigation button .search-icon {
+    width: 42px;
+    height: 42px;
+    color: #B90045;
+}
+
+/* HALAMAN SCAN BARCODE */
+.scan-screen {
+    background-color: #F8EB8A;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+.back-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 65px;
+    height: 65px;
+    border: none;
+    border-radius: 18px;
+    background-color: #E7E2E5;
+    color: #913CFF;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+
+/* HALAMAN INPUT BARCODE */
+
+.scan-screen {
+    background-color: #F8EB8A;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+/* Kontainer utama */
+.input-barcode-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 110px 15px 40px;
+}
+
+/* Foto ilustrasi barcode */
+.barcode-icon {
+    width: 350px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.barcode-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Judul */
+.barcode-title {
+    color: #536DB0;
+    font-size: 27px;
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+/* Deskripsi */
+.barcode-description {
+    color: #536DB0;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* Petunjuk */
+.barcode-guide {
+    width: 100%;
+    padding: 18px;
+    background-color: #FFFDE9;
+    border-radius: 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.barcode-guide h3 {
+    color: #B90045;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.barcode-guide p {
+    color: #536DB0;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+/* Form barcode */
+.barcode-form {
+    width: 100%;
+}
+
+.barcode-form label {
+    display: block;
+    color: #B90045;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#barcode-input {
+    width: 100%;
+    height: 50px;
+    padding: 0 15px;
+    background-color: white;
+    border: 2px solid #C7D936;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+#barcode-input:focus {
+    border-color: #913CFF;
+}
+
+#barcode-input::placeholder {
+    color: #AAAAAA;
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+.barcode-hint {
+    color: #536DB0;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+/* Tombol cari produk */
+.search-barcode-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background-color: #C90045;
+    color: #FFF3A0;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.search-barcode-button:hover {
+    background-color: #A90039;
+}
+
+/* Pesan kesalahan */
+.barcode-error {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: #FFE0E0;
+    color: #B90045;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+.scan-instructions {
+    width: 90%;
+    margin-top: 20px;
+    color: #536DB0;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.scan-now-button {
+    display: block;
+    width: 85%;
+    margin-top: 90px;
+    padding: 20px;
+    border: none;
+    border-radius: 50px;
+    background-color: #C90045;
+    color: #FFF3A0;
+    font-size: 28px;
+    font-weight: bold;
+    font-style: italic;
+    cursor: pointer;
+}
+
+/* HALAMAN DETAIL PRODUK */
+.detail-screen {
+    width: 100%;
+    max-width: 448px;
+    min-height: 100vh;
+    background-color: #FFFDE9;
+    padding: 30px;
+}
+
+#back-detail {
+    background-color: #FFD5D8;
+    color: #B90045;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.detail-content {
+    margin-top: 40px;
+    text-align: center;
+}
+
+#detail-image {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    margin: 0 auto 25px;
+    border-radius: 20px;
+}
+
+#detail-name {
+    color: #B90045;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#detail-description {
+    color: #536DB0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* NUTRITION FACT */
+.nutrition-title {
+    margin-top: 30px;
+    color: #B90045;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nutrition-chart {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 25px;
+    height: 150px;
+    margin: 25px 0 10px;
+}
+
+.nutrition-bar {
+    width: 55px;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding-bottom: 10px;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.sugar {
+    height: 70%;
+    background-color: #F5A623;
+}
+
+.fat {
+    height: 90%;
+    background-color: #E87979;
+}
+
+.salt {
+    height: 45%;
+    background-color: #718ACB;
+}
+
+.nutrition-note {
+    text-align: center;
+    color: #536DB0;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+#portion-input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #D9B8B8;
+    border-radius: 10px;
+    outline: none;
+}
+
+#check-result {
+    width: 100%;
+    padding: 13px;
+    background-color: #B90045;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* HALAMAN RESULT */
+.result-screen {
+    width: 100%;
+    max-width: 448px;
+    min-height: 100vh;
+    background-color: #FFFDE9;
+    padding: 25px 30px 35px;
+}
+
+#back-result {
+    background-color: #FFD5D8;
+    color: #B90045;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.result-content {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.result-content h2 {
+    color: #B90045;
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+#result-image {
+    display: block;
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+#result-name {
+    color: #B90045;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#result-portion {
+    color: #536DB0;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* KOTAK HASIL NUTRISI */
+.result-nutrition {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #FFE4A8;
+    border-radius: 20px;
+    text-align: left;
+}
+
+.result-nutrition h3 {
+    color: #B90045;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5px;
+    border-bottom: 1px solid #E8BFC5;
+    color: #536DB0;
+    font-size: 15px;
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}
+
+.result-item strong {
+    color: #B90045;
+    font-weight: bold;
+}
+
+/* CONSUMPTION DATE */
+.consumption-title {
+    color: #B90045;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+/* KALENDER */
+.calendar {
+    background-color: #FFD5D8;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.calendar-header h3 {
+    color: #B90045;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.calendar-header button {
+    background-color: #FFFDE9;
+    color: #B90045;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.calendar-days,
+.calendar-date {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    gap: 5px;
+}
+
+.calendar-days {
+    color: #B90045;
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.calendar-date button {
+    background-color: transparent;
+    border: none;
+    padding: 8px 0;
+    color: #536DB0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.calendar-date button.selected {
+    background-color: #FFE4A8;
+    color: #B90045;
+    font-weight: bold;
+}
+
+/* TOMBOL SIMPAN */
+#save-history {
+    width: 100%;
+    background-color: #C90045;
+    color: #FFF3A0;
+    border: none;
+    border-radius: 15px;
+    padding: 13px;
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* HALAMAN FOOD HISTORY */
+.history-screen {
+    width: 100%;
+    max-width: 448px;
+    min-height: 100vh;
+    background-color: #FFFDE9;
+    padding: 15px 30px 30px;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history-header button {
+    border: none;
+    background-color: #E7E2E5;
+    color: #913CFF;
+    font-size: 30px;
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.history-screen h1 {
+    color: #536DB0;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 55px 0 20px;
+}
+
+#history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.history-card {
+    min-height: 120px;
+    padding: 20px;
+    border-radius: 25px;
+    color: white;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+}
+
+.history-card:nth-child(4n + 1) {
+    background: linear-gradient(#C90045, #79002D);
+}
+
+.history-card:nth-child(4n + 2) {
+    background: linear-gradient(#913CFF, #6124A5);
+}
+
+.history-card:nth-child(4n + 3) {
+    background: linear-gradient(#FF777B, #F43E49);
+}
+
+.history-card:nth-child(4n + 4) {
+    background: linear-gradient(#C7D936, #849900);
+}
+
+.history-card h3 {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.history-card p {
+    font-size: 13px;
+    margin: 4px 0;
+}
+
+.empty-history {
+    color: #536DB0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+#history-button {
+    cursor: pointer;
+}
+
+
+/* PRODUCT NOT FOUND */
+.not-found-screen {
+    background-color: #ffd237;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.not-found-content {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+/* ILUSTRASI PRODUCT NOT FOUND */
+.not-found-illustration {
+    width: 330px;
+    height: 330px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 45px;
+    margin-bottom: 25px;
+}
+
+.not-found-illustration img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.not-found-content h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.not-found-content p {
+    font-size: 15px;
+    color: #252525;
+    margin-bottom: 30px;
+}
+
+#try-again {
+    background-color: #B90045;
+    padding: 14px 35px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: #ffd237;
+    cursor: pointer;
+}
