@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chee Giee - cek gizi produk</title>
+<meta name="claude:search" content="Chee Giee adalah prototipe web cek gizi produk kemasan. Pengguna memilih produk atau memasukkan barcode, menghitung gula, lemak, dan garam per porsi, lalu menyimpan riwayat. Tampilannya ceria dengan maskot bermata besar, gambar pixel art, dan animasi scroll.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Rubik:ital,wght@0,400;0,500;0,700;1,700;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="splash" role="button" tabindex="0" aria-label="Sedang memuat. Ketuk untuk melewati">
+  <div class="mascot big" aria-hidden="true">
+    <div class="brows"><i></i><i></i></div>
+    <div class="eyes"><span class="eye"><b></b></span><span class="eye"><b></b></span></div>
+    <div class="nose"></div>
+  </div>
+  <p class="logo-big">CHEE<br>GIEE</p>
+  <div class="loader" aria-hidden="true">
+    <div class="loader-bar"><i id="load-fill"></i></div>
+    <p>Memuat <b id="load-num">0%</b></p>
+  </div>
+  <div class="dome"></div>
+</div>
+
+<header id="topbar">
+  <a href="#home" class="brand"><span class="mini-eyes" aria-hidden="true"><span class="eye"><b></b></span><span class="eye"><b></b></span></span>Chee Giee</a>
+  <nav>
+    <div class="tabs" data-on="0">
+      <a href="#katalog" data-scroll="katalog">Produk</a>
+      <a href="#history">Riwayat</a>
+    </div>
+    <a href="#register" class="nav-cta" id="nav-user">Daftar</a>
+  </nav>
+</header>
+
+<main>
+<!-- BERANDA -->
+<section id="view-home" class="view">
+  <div class="hero">
+    <div class="floaters" aria-hidden="true">
+      <img class="fl f1" data-depth="1.4" src="images/pixel-sari-roti.webp" alt="">
+      <img class="fl f2" data-depth=".7" src="images/cute-pixel-yakult-bottle.webp" alt="">
+      <img class="fl f3" data-depth="1" src="images/pixel-tango.webp" alt="">
+      <img class="fl f4" data-depth="1.7" src="images/indomie-goreng.webp" alt="">
+      <img class="fl f5" data-depth=".9" src="images/ultra-milk-coklat.webp" alt="">
+      <img class="fl f6" data-depth="1.2" src="images/bengbeng.webp" alt="">
+    </div>
+    <div class="hero-copy">
+      <div class="mascot" aria-hidden="true">
+        <div class="brows"><i></i><i></i></div>
+        <div class="eyes"><span class="eye"><b></b></span><span class="eye"><b></b></span></div>
+        <div class="nose"></div>
+      </div>
+      <h1>Intip dulu,<br>baru ngemil.</h1>
+      <p>Hai <span id="hello-name">kamu</span>! Cek gula, garam, dan lemak makanan kemasan sesuai porsi yang benar-benar kamu makan.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" href="#scan">Masukkan barcode</a>
+        <a class="btn btn-cream" href="#katalog" data-scroll="katalog">Pilih produk</a>
+      </div>
+    </div>
+    <div class="hill"></div>
+  </div>
+
+  <!-- ADEGAN SCROLL GGL -->
+  <div class="ggl" id="ggl">
+    <div class="ggl-inner">
+      <h2>Sehari cukupnya segini</h2>
+      <div class="ggl-stage">
+        <article class="ggl-panel" data-bg="#D92F52">
+          <p class="ggl-num">4</p>
+          <div><h3>sendok makan gula</h3><p>Sekitar 50 gram. Minuman manis dalam kemasan bisa cepat menghabiskan jatah ini.</p></div>
+          <div class="spoons" data-n="4"></div>
+        </article>
+        <article class="ggl-panel" data-bg="#536DB0">
+          <p class="ggl-num">1</p>
+          <div><h3>sendok teh garam</h3><p>Sekitar 5 gram, setara 2.000 mg natrium. Bumbu mi instan sering jadi penyumbang besar.</p></div>
+          <div class="spoons small" data-n="1"></div>
+        </article>
+        <article class="ggl-panel" data-bg="#7B2BE0">
+          <p class="ggl-num">5</p>
+          <div><h3>sendok makan lemak</h3><p>Sekitar 67 gram. Gorengan, wafer, dan cokelat ikut dihitung.</p></div>
+          <div class="spoons" data-n="5"></div>
+        </article>
+      </div>
+      <p class="source">Referensi umum orang dewasa dari Kementerian Kesehatan RI, bukan target pribadi atau diagnosis.</p>
+    </div>
+  </div>
+
+  <!-- KATALOG -->
+  <div class="katalog" id="katalog">
+    <button class="banner" type="button" data-go="history">
+      <span><small>Halo <span id="display-username">USER</span>!</small><strong>Lihat progres<br>makanmu di sini</strong></span>
+      <span class="banner-count"><b id="history-count">0</b> catatan</span>
+    </button>
+    <h2>Mau cek yang mana?</h2>
+    <div class="tools">
+      <label class="search"><span class="sr">Cari produk</span><input id="search" type="search" placeholder="Cari makanan atau minuman"></label>
+      <div class="chips" role="group" aria-label="Kategori">
+        <button type="button" data-cat="all" aria-pressed="true">Semua</button>
+        <button type="button" data-cat="minuman" aria-pressed="false">Minuman</button>
+        <button type="button" data-cat="mie" aria-pressed="false">Mi instan</button>
+        <button type="button" data-cat="camilan" aria-pressed="false">Camilan</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p id="no-result" class="empty" hidden>Produk tidak ada di daftar. <a href="#scan">Coba lewat barcode</a>.</p>
+  </div>
+</section>
+
+<!-- DAFTAR -->
+<section id="view-register" class="view narrow" hidden>
+  <div class="mascot" aria-hidden="true">
+    <div class="brows"><i></i><i></i></div>
+    <div class="eyes"><span class="eye"><b></b></span><span class="eye"><b></b></span></div>
+    <div class="nose"></div>
+  </div>
+  <h2 class="title-blue">Siap hidup lebih teratur?</h2>
+  <form id="register-form">
+    <label>Username<input id="username" autocomplete="off" required></label>
+    <label>Email<input id="email" type="email" autocomplete="off" required></label>
+    <label>Kata sandi<input id="password" type="password" autocomplete="off" required></label>
+    <p class="demo">Prototipe: tidak ada akun yang dibuat dan data tidak dikirim. Jangan pakai kata sandi asli.</p>
+    <button class="btn btn-red wide">Aku siap</button>
+  </form>
+  <a class="skip" href="#home">Lewati dulu</a>
+</section>
+
+<!-- DETAIL -->
+<section id="view-detail" class="view" hidden>
+  <a class="back" href="#home" data-back>Kembali</a>
+  <div class="detail">
+    <div class="photo"><span class="tag" id="d-tag"></span><img id="d-img" alt=""></div>
+    <div>
+      <h2 id="d-name"></h2>
+      <p id="d-desc" class="muted"></p>
+      <label class="portion" for="portion">Porsi kamu (<span class="u">gram</span>)</label>
+      <div class="presets" id="presets" role="group" aria-label="Pilihan porsi cepat"></div>
+      <div class="portion-row">
+        <input id="portion-range" type="range" min="1" max="500" aria-label="Geser porsi">
+        <input id="portion" type="number" min="1" max="5000" inputmode="numeric">
+      </div>
+      <p class="live" id="d-live" aria-live="polite"></p>
+      <div class="seg" role="group" aria-label="Dasar grafik">
+        <button type="button" data-mode="porsi" aria-pressed="true">Porsimu</button>
+        <button type="button" data-mode="seratus" aria-pressed="false">Per 100 <span class="us">g</span></button>
+      </div>
+      <div class="chart" id="d-chart"></div>
+      <p class="note" id="d-basis"></p>
+      <div class="spoonbox">
+        <p id="spoon-text" aria-live="polite"></p>
+        <div id="spoon-row" aria-hidden="true"></div>
+      </div>
+      <div class="verdict"><span class="mini-eyes" aria-hidden="true"><span class="eye"><b></b></span><span class="eye"><b></b></span></span><p id="d-verdict"></p></div>
+      <button class="btn btn-purple wide" id="check">Lihat hasil</button>
+    </div>
+  </div>
+</section>
+
+<!-- HASIL -->
+<section id="view-result" class="view narrow" hidden>
+  <a class="back" href="#detail">Kembali</a>
+  <h2 class="title-red">Hasilmu</h2>
+  <p class="center"><b id="r-name"></b><br><span id="r-portion" class="muted"></span></p>
+  <div class="rings" id="rings"></div>
+  <p class="note center">Persen dari batas harian orang dewasa.</p>
+  <h3 class="title-red">Tanggal konsumsi</h3>
+  <div class="calendar">
+    <div class="cal-head"><button type="button" id="prev" aria-label="Bulan sebelumnya">‹</button><b id="month"></b><button type="button" id="next" aria-label="Bulan berikutnya">›</button></div>
+    <div class="cal-grid cal-names"><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span></div>
+    <div class="cal-grid" id="days"></div>
+  </div>
+  <button class="btn btn-yellow wide" id="save">Simpan ke riwayat</button>
+</section>
+
+<!-- RIWAYAT -->
+<section id="view-history" class="view narrow" hidden>
+  <div class="row"><a class="back" href="#home">Kembali</a><button class="btn-small" id="edit" aria-pressed="false">Ubah</button></div>
+  <h2 class="title-blue">Riwayat makananmu</h2>
+  <div id="today" class="today"></div>
+  <div id="history-list"></div>
+</section>
+
+<!-- BARCODE -->
+<section id="view-scan" class="view narrow" hidden>
+  <a class="back" href="#home">Kembali</a>
+  <div class="scanbox"><img src="images/nomor-barcode-produk.webp" alt="Contoh letak nomor barcode"><i aria-hidden="true"></i></div>
+  <h2 class="title-blue">Masukkan barcode</h2>
+  <p class="center muted">Angkanya ada di bawah garis-garis barcode pada kemasan.</p>
+  <form id="scan-form" novalidate>
+    <label>Nomor barcode<input id="barcode" inputmode="numeric" maxlength="14" autocomplete="off" placeholder="8 sampai 14 angka"></label>
+    <p id="scan-msg" class="msg" role="status" hidden></p>
+    <button class="btn btn-red wide" id="scan-submit">Cari produk</button>
+  </form>
+</section>
+
+<!-- TIDAK DITEMUKAN -->
+<section id="view-notfound" class="view narrow center" hidden>
+  <img class="nf" src="images/product-not-found.webp" alt="">
+  <h2 class="title-red">Produk tidak ditemukan</h2>
+  <p>Cek lagi angkanya, atau coba produk lain.</p>
+  <a class="btn btn-red" href="#scan">Coba lagi</a>
+</section>
+</main>
+
+<footer id="footer">
+  <div class="foot-inner">
+    <div>
+      <a href="#home" class="brand"><span class="mini-eyes" aria-hidden="true"><span class="eye"><b></b></span><span class="eye"><b></b></span></span>Chee Giee</a>
+      <p>Intip dulu, baru ngemil. Cek gula, garam, dan lemak sesuai porsimu.</p>
+    </div>
+    <nav aria-label="Tautan bawah">
+      <a href="#katalog" data-scroll="katalog">Produk</a>
+      <a href="#scan">Barcode</a>
+      <a href="#history">Riwayat</a>
+    </nav>
+    <p class="foot-note">Prototipe Project Group 4. Batas harian merujuk Kementerian Kesehatan RI, pencarian barcode memakai Open Food Facts. Bukan diagnosis atau saran medis.</p>
+  </div>
+</footer>
+
+<a href="#scan" id="fab" aria-label="Masukkan barcode">
+  <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 11V5h7M29 5h7v6M36 29v6h-7M11 35H4v-6" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M11 12v16M16 12v16M22 12v16M25 12v16M29 12v16" stroke="currentColor" stroke-width="2.4"/></svg>
+</a>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
